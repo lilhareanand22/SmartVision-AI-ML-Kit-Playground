@@ -173,7 +173,7 @@ android.ai.smartvisionaimlkitplayground/
 ---
 
 #### Phase 0D: CameraX Integration & Image Input Pipeline
-**Status**: 🟡 Pending  
+**Status**: 🟢 Completed  
 
 **What Gets Built:**
 1. `CameraXManager` — Hilt-injectable CameraX lifecycle-aware manager

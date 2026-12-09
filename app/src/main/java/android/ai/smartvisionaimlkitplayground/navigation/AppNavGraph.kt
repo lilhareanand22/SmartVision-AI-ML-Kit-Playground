@@ -2,6 +2,7 @@ package android.ai.smartvisionaimlkitplayground.navigation
 
 import android.ai.smartvisionaimlkitplayground.feature.home.HomeScreen
 import android.ai.smartvisionaimlkitplayground.feature.home.HomeViewModel
+import android.ai.smartvisionaimlkitplayground.feature.textrecognition.presentation.TextRecognitionScreen
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.navigation.NavHostController
@@ -32,8 +33,7 @@ fun AppNavGraph(
         }
 
         composable<Route.TextRecognition> {
-            FeaturePlaceholderScreen(
-                feature = featuresByRoute.getValue(Route.TextRecognition),
+            TextRecognitionScreen(
                 onNavigateBack = { navController.navigateUp() }
             )
         }

@@ -1,0 +1,125 @@
+package android.ai.smartvisionaimlkitplayground.navigation
+
+import android.ai.smartvisionaimlkitplayground.feature.home.HomeScreen
+import android.ai.smartvisionaimlkitplayground.feature.home.HomeViewModel
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.navigation.NavHostController
+import androidx.navigation.compose.NavHost
+import androidx.navigation.compose.composable
+import androidx.navigation.compose.rememberNavController
+
+@Composable
+fun AppNavGraph(
+    modifier: Modifier = Modifier,
+    navController: NavHostController = rememberNavController()
+) {
+    val featuresByRoute = HomeViewModel.defaultFeatures.associateBy { it.route }
+
+    NavHost(
+        navController = navController,
+        startDestination = Route.Home,
+        modifier = modifier
+    ) {
+        composable<Route.Home> {
+            HomeScreen(
+                onNavigateToFeature = { route ->
+                    navController.navigate(route) {
+                        launchSingleTop = true
+                    }
+                }
+            )
+        }
+
+        composable<Route.TextRecognition> {
+            FeaturePlaceholderScreen(
+                feature = featuresByRoute.getValue(Route.TextRecognition),
+                onNavigateBack = { navController.navigateUp() }
+            )
+        }
+        composable<Route.BarcodeScanning> {
+            FeaturePlaceholderScreen(
+                feature = featuresByRoute.getValue(Route.BarcodeScanning),
+                onNavigateBack = { navController.navigateUp() }
+            )
+        }
+        composable<Route.FaceDetection> {
+            FeaturePlaceholderScreen(
+                feature = featuresByRoute.getValue(Route.FaceDetection),
+                onNavigateBack = { navController.navigateUp() }
+            )
+        }
+        composable<Route.ImageLabeling> {
+            FeaturePlaceholderScreen(
+                feature = featuresByRoute.getValue(Route.ImageLabeling),
+                onNavigateBack = { navController.navigateUp() }
+            )
+        }
+        composable<Route.ObjectDetection> {
+            FeaturePlaceholderScreen(
+                feature = featuresByRoute.getValue(Route.ObjectDetection),
+                onNavigateBack = { navController.navigateUp() }
+            )
+        }
+        composable<Route.PoseDetection> {
+            FeaturePlaceholderScreen(
+                feature = featuresByRoute.getValue(Route.PoseDetection),
+                onNavigateBack = { navController.navigateUp() }
+            )
+        }
+        composable<Route.SelfieSegmentation> {
+            FeaturePlaceholderScreen(
+                feature = featuresByRoute.getValue(Route.SelfieSegmentation),
+                onNavigateBack = { navController.navigateUp() }
+            )
+        }
+        composable<Route.LanguageIdentification> {
+            FeaturePlaceholderScreen(
+                feature = featuresByRoute.getValue(Route.LanguageIdentification),
+                onNavigateBack = { navController.navigateUp() }
+            )
+        }
+        composable<Route.Translation> {
+            FeaturePlaceholderScreen(
+                feature = featuresByRoute.getValue(Route.Translation),
+                onNavigateBack = { navController.navigateUp() }
+            )
+        }
+        composable<Route.SmartReply> {
+            FeaturePlaceholderScreen(
+                feature = featuresByRoute.getValue(Route.SmartReply),
+                onNavigateBack = { navController.navigateUp() }
+            )
+        }
+        composable<Route.DigitalInkRecognition> {
+            FeaturePlaceholderScreen(
+                feature = featuresByRoute.getValue(Route.DigitalInkRecognition),
+                onNavigateBack = { navController.navigateUp() }
+            )
+        }
+        composable<Route.DocumentScanner> {
+            FeaturePlaceholderScreen(
+                feature = featuresByRoute.getValue(Route.DocumentScanner),
+                onNavigateBack = { navController.navigateUp() }
+            )
+        }
+        composable<Route.FaceMeshDetection> {
+            FeaturePlaceholderScreen(
+                feature = featuresByRoute.getValue(Route.FaceMeshDetection),
+                onNavigateBack = { navController.navigateUp() }
+            )
+        }
+        composable<Route.EntityExtraction> {
+            FeaturePlaceholderScreen(
+                feature = featuresByRoute.getValue(Route.EntityExtraction),
+                onNavigateBack = { navController.navigateUp() }
+            )
+        }
+        composable<Route.SubjectSegmentation> {
+            FeaturePlaceholderScreen(
+                feature = featuresByRoute.getValue(Route.SubjectSegmentation),
+                onNavigateBack = { navController.navigateUp() }
+            )
+        }
+    }
+}

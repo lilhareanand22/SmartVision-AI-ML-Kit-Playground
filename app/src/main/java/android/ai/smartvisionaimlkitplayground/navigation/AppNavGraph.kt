@@ -1,5 +1,6 @@
 package android.ai.smartvisionaimlkitplayground.navigation
 
+import android.ai.smartvisionaimlkitplayground.feature.barcodescanning.presentation.BarcodeScanningScreen
 import android.ai.smartvisionaimlkitplayground.feature.home.HomeScreen
 import android.ai.smartvisionaimlkitplayground.feature.home.HomeViewModel
 import android.ai.smartvisionaimlkitplayground.feature.textrecognition.presentation.TextRecognitionScreen
@@ -38,8 +39,7 @@ fun AppNavGraph(
             )
         }
         composable<Route.BarcodeScanning> {
-            FeaturePlaceholderScreen(
-                feature = featuresByRoute.getValue(Route.BarcodeScanning),
+            BarcodeScanningScreen(
                 onNavigateBack = { navController.navigateUp() }
             )
         }

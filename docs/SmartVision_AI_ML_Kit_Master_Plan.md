@@ -275,7 +275,7 @@ Recognizes and extracts text from images, supporting Latin, Chinese, Devanagari,
 ---
 
 ### Phase 2: Barcode Scanning
-**Status**: 🟡 Pending  
+**Status**: 🟢 Completed  
 **ML Kit API**: `com.google.mlkit:barcode-scanning`
 
 #### What the API Does:

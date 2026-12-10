@@ -1,6 +1,7 @@
 package android.ai.smartvisionaimlkitplayground.navigation
 
 import android.ai.smartvisionaimlkitplayground.feature.barcodescanning.presentation.BarcodeScanningScreen
+import android.ai.smartvisionaimlkitplayground.feature.facedetection.presentation.FaceDetectionScreen
 import android.ai.smartvisionaimlkitplayground.feature.home.HomeScreen
 import android.ai.smartvisionaimlkitplayground.feature.home.HomeViewModel
 import android.ai.smartvisionaimlkitplayground.feature.textrecognition.presentation.TextRecognitionScreen
@@ -44,8 +45,7 @@ fun AppNavGraph(
             )
         }
         composable<Route.FaceDetection> {
-            FeaturePlaceholderScreen(
-                feature = featuresByRoute.getValue(Route.FaceDetection),
+            FaceDetectionScreen(
                 onNavigateBack = { navController.navigateUp() }
             )
         }

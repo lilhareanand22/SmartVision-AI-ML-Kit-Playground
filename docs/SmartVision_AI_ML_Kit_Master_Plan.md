@@ -303,7 +303,7 @@ Scans and decodes 1D barcodes (Code 128, Code 39, Code 93, Codabar, EAN-8, EAN-1
 ---
 
 ### Phase 3: Face Detection
-**Status**: 🟡 Pending  
+**Status**: 🟢 Completed  
 **ML Kit API**: `com.google.mlkit:face-detection`
 
 #### What the API Does:

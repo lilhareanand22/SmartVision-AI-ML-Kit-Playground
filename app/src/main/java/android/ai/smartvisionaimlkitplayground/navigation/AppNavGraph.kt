@@ -7,13 +7,13 @@ import android.ai.smartvisionaimlkitplayground.feature.entityextraction.presenta
 import android.ai.smartvisionaimlkitplayground.feature.facedetection.presentation.FaceDetectionScreen
 import android.ai.smartvisionaimlkitplayground.feature.facemesh.presentation.FaceMeshScreen
 import android.ai.smartvisionaimlkitplayground.feature.home.HomeScreen
-import android.ai.smartvisionaimlkitplayground.feature.home.HomeViewModel
 import android.ai.smartvisionaimlkitplayground.feature.imagelabeling.presentation.ImageLabelingScreen
 import android.ai.smartvisionaimlkitplayground.feature.languageid.presentation.LanguageIdScreen
 import android.ai.smartvisionaimlkitplayground.feature.objectdetection.presentation.ObjectDetectionScreen
 import android.ai.smartvisionaimlkitplayground.feature.posedetection.presentation.PoseDetectionScreen
 import android.ai.smartvisionaimlkitplayground.feature.selfiesegmentation.presentation.SelfieSegmentationScreen
 import android.ai.smartvisionaimlkitplayground.feature.smartreply.presentation.SmartReplyScreen
+import android.ai.smartvisionaimlkitplayground.feature.subjectsegmentation.presentation.SubjectSegmentationScreen
 import android.ai.smartvisionaimlkitplayground.feature.textrecognition.presentation.TextRecognitionScreen
 import android.ai.smartvisionaimlkitplayground.feature.translation.presentation.TranslationScreen
 import androidx.compose.runtime.Composable
@@ -28,8 +28,6 @@ fun AppNavGraph(
     modifier: Modifier = Modifier,
     navController: NavHostController = rememberNavController()
 ) {
-    val featuresByRoute = HomeViewModel.defaultFeatures.associateBy { it.route }
-
     NavHost(
         navController = navController,
         startDestination = Route.Home,
@@ -116,8 +114,7 @@ fun AppNavGraph(
             )
         }
         composable<Route.SubjectSegmentation> {
-            FeaturePlaceholderScreen(
-                feature = featuresByRoute.getValue(Route.SubjectSegmentation),
+            SubjectSegmentationScreen(
                 onNavigateBack = { navController.navigateUp() }
             )
         }

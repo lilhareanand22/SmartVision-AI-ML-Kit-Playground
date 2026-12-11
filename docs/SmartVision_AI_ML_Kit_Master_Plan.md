@@ -650,7 +650,7 @@ Identifies and extracts structured entities from text — dates/times, addresses
 ---
 
 ### Phase 15: Subject Segmentation
-**Status**: 🟡 Pending  
+**Status**: 🟢 Completed  
 **ML Kit API**: `com.google.android.gms:play-services-mlkit-subject-segmentation`
 
 #### What the API Does:
@@ -678,7 +678,7 @@ Segments multiple foreground subjects (people, pets, objects) from the backgroun
 ---
 
 ### Phase 16: Polish, Testing & Interview Prep Compilation
-**Status**: 🟡 Pending  
+**Status**: 🟢 Completed  
 
 #### What Gets Built:
 1. **Unit Tests** — JUnit tests for all processors and ViewModels

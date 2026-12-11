@@ -389,7 +389,7 @@ Detects and tracks up to 5 objects in real time, providing bounding boxes, track
 ---
 
 ### Phase 6: Pose Detection
-**Status**: 🟡 Pending  
+**Status**: 🟢 Completed  
 **ML Kit API**: `com.google.mlkit:pose-detection` + `pose-detection-accurate`
 
 #### What the API Does:

@@ -5,6 +5,7 @@ import android.ai.smartvisionaimlkitplayground.feature.facedetection.presentatio
 import android.ai.smartvisionaimlkitplayground.feature.home.HomeScreen
 import android.ai.smartvisionaimlkitplayground.feature.home.HomeViewModel
 import android.ai.smartvisionaimlkitplayground.feature.imagelabeling.presentation.ImageLabelingScreen
+import android.ai.smartvisionaimlkitplayground.feature.languageid.presentation.LanguageIdScreen
 import android.ai.smartvisionaimlkitplayground.feature.objectdetection.presentation.ObjectDetectionScreen
 import android.ai.smartvisionaimlkitplayground.feature.posedetection.presentation.PoseDetectionScreen
 import android.ai.smartvisionaimlkitplayground.feature.selfiesegmentation.presentation.SelfieSegmentationScreen
@@ -74,8 +75,7 @@ fun AppNavGraph(
             )
         }
         composable<Route.LanguageIdentification> {
-            FeaturePlaceholderScreen(
-                feature = featuresByRoute.getValue(Route.LanguageIdentification),
+            LanguageIdScreen(
                 onNavigateBack = { navController.navigateUp() }
             )
         }

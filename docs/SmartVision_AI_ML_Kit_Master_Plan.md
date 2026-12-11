@@ -447,7 +447,7 @@ Segments person from background in images/video, generating a segmentation mask 
 ---
 
 ### Phase 8: Language Identification
-**Status**: 🟡 Pending  
+**Status**: 🟢 Completed  
 **ML Kit API**: `com.google.mlkit:language-id`
 
 #### What the API Does:

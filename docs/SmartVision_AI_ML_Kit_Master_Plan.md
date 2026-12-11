@@ -564,7 +564,7 @@ Recognizes handwritten text drawn on a digital surface (touchscreen). Takes stro
 ---
 
 ### Phase 12: Document Scanner
-**Status**: 🟡 Pending  
+**Status**: 🟢 Completed  
 **ML Kit API**: `com.google.android.gms:play-services-mlkit-document-scanner`
 
 #### What the API Does:

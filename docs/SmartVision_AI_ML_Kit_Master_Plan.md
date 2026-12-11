@@ -418,7 +418,7 @@ Detects human body pose by locating 33 body landmarks (joints) in real time. Ret
 ---
 
 ### Phase 7: Selfie Segmentation
-**Status**: 🟡 Pending  
+**Status**: 🟢 Completed  
 **ML Kit API**: `com.google.mlkit:segmentation-selfie`
 
 #### What the API Does:

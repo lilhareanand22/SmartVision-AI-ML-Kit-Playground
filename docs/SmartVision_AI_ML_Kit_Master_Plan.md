@@ -476,7 +476,7 @@ Identifies the language of a given text string. Returns BCP-47 language codes wi
 ---
 
 ### Phase 9: On-Device Translation
-**Status**: 🟡 Pending  
+**Status**: 🟢 Completed  
 **ML Kit API**: `com.google.mlkit:translate`
 
 #### What the API Does:

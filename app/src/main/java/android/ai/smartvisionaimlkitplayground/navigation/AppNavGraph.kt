@@ -10,6 +10,7 @@ import android.ai.smartvisionaimlkitplayground.feature.objectdetection.presentat
 import android.ai.smartvisionaimlkitplayground.feature.posedetection.presentation.PoseDetectionScreen
 import android.ai.smartvisionaimlkitplayground.feature.selfiesegmentation.presentation.SelfieSegmentationScreen
 import android.ai.smartvisionaimlkitplayground.feature.textrecognition.presentation.TextRecognitionScreen
+import android.ai.smartvisionaimlkitplayground.feature.translation.presentation.TranslationScreen
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.navigation.NavHostController
@@ -80,8 +81,7 @@ fun AppNavGraph(
             )
         }
         composable<Route.Translation> {
-            FeaturePlaceholderScreen(
-                feature = featuresByRoute.getValue(Route.Translation),
+            TranslationScreen(
                 onNavigateBack = { navController.navigateUp() }
             )
         }

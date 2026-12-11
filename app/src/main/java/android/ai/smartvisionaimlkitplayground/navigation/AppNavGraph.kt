@@ -4,6 +4,7 @@ import android.ai.smartvisionaimlkitplayground.feature.barcodescanning.presentat
 import android.ai.smartvisionaimlkitplayground.feature.digitalinkrec.presentation.DigitalInkScreen
 import android.ai.smartvisionaimlkitplayground.feature.documentscanner.presentation.DocumentScannerScreen
 import android.ai.smartvisionaimlkitplayground.feature.facedetection.presentation.FaceDetectionScreen
+import android.ai.smartvisionaimlkitplayground.feature.facemesh.presentation.FaceMeshScreen
 import android.ai.smartvisionaimlkitplayground.feature.home.HomeScreen
 import android.ai.smartvisionaimlkitplayground.feature.home.HomeViewModel
 import android.ai.smartvisionaimlkitplayground.feature.imagelabeling.presentation.ImageLabelingScreen
@@ -104,8 +105,7 @@ fun AppNavGraph(
             )
         }
         composable<Route.FaceMeshDetection> {
-            FeaturePlaceholderScreen(
-                feature = featuresByRoute.getValue(Route.FaceMeshDetection),
+            FaceMeshScreen(
                 onNavigateBack = { navController.navigateUp() }
             )
         }

@@ -3,6 +3,7 @@ package android.ai.smartvisionaimlkitplayground.navigation
 import android.ai.smartvisionaimlkitplayground.feature.barcodescanning.presentation.BarcodeScanningScreen
 import android.ai.smartvisionaimlkitplayground.feature.digitalinkrec.presentation.DigitalInkScreen
 import android.ai.smartvisionaimlkitplayground.feature.documentscanner.presentation.DocumentScannerScreen
+import android.ai.smartvisionaimlkitplayground.feature.entityextraction.presentation.EntityExtractionScreen
 import android.ai.smartvisionaimlkitplayground.feature.facedetection.presentation.FaceDetectionScreen
 import android.ai.smartvisionaimlkitplayground.feature.facemesh.presentation.FaceMeshScreen
 import android.ai.smartvisionaimlkitplayground.feature.home.HomeScreen
@@ -110,8 +111,7 @@ fun AppNavGraph(
             )
         }
         composable<Route.EntityExtraction> {
-            FeaturePlaceholderScreen(
-                feature = featuresByRoute.getValue(Route.EntityExtraction),
+            EntityExtractionScreen(
                 onNavigateBack = { navController.navigateUp() }
             )
         }

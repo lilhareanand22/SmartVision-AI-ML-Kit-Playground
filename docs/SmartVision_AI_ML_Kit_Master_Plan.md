@@ -506,7 +506,7 @@ Translates text between 50+ languages entirely on-device. Downloads language mod
 ---
 
 ### Phase 10: Smart Reply
-**Status**: 🟡 Pending  
+**Status**: 🟢 Completed  
 **ML Kit API**: `com.google.mlkit:smart-reply`
 
 #### What the API Does:

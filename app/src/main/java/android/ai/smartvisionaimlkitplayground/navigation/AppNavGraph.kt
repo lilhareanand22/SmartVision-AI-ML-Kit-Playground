@@ -4,6 +4,7 @@ import android.ai.smartvisionaimlkitplayground.feature.barcodescanning.presentat
 import android.ai.smartvisionaimlkitplayground.feature.facedetection.presentation.FaceDetectionScreen
 import android.ai.smartvisionaimlkitplayground.feature.home.HomeScreen
 import android.ai.smartvisionaimlkitplayground.feature.home.HomeViewModel
+import android.ai.smartvisionaimlkitplayground.feature.imagelabeling.presentation.ImageLabelingScreen
 import android.ai.smartvisionaimlkitplayground.feature.textrecognition.presentation.TextRecognitionScreen
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
@@ -50,8 +51,7 @@ fun AppNavGraph(
             )
         }
         composable<Route.ImageLabeling> {
-            FeaturePlaceholderScreen(
-                feature = featuresByRoute.getValue(Route.ImageLabeling),
+            ImageLabelingScreen(
                 onNavigateBack = { navController.navigateUp() }
             )
         }

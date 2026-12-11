@@ -1,6 +1,7 @@
 package android.ai.smartvisionaimlkitplayground.navigation
 
 import android.ai.smartvisionaimlkitplayground.feature.barcodescanning.presentation.BarcodeScanningScreen
+import android.ai.smartvisionaimlkitplayground.feature.digitalinkrec.presentation.DigitalInkScreen
 import android.ai.smartvisionaimlkitplayground.feature.facedetection.presentation.FaceDetectionScreen
 import android.ai.smartvisionaimlkitplayground.feature.home.HomeScreen
 import android.ai.smartvisionaimlkitplayground.feature.home.HomeViewModel
@@ -92,8 +93,7 @@ fun AppNavGraph(
             )
         }
         composable<Route.DigitalInkRecognition> {
-            FeaturePlaceholderScreen(
-                feature = featuresByRoute.getValue(Route.DigitalInkRecognition),
+            DigitalInkScreen(
                 onNavigateBack = { navController.navigateUp() }
             )
         }
